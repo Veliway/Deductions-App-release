@@ -1,0 +1,36 @@
+PROPRIETARY SOFTWARE LICENSE — DEVOTED DEDUCTIONS
+
+Copyright (c) 2026 Devoted Deductions. All rights reserved.
+
+This software and associated documentation files (the "Software"), including
+automation workflows, field mappings, database schemas, integrations, and
+user interfaces for Devoted Deductions, are proprietary and confidential.
+
+1. Grant of License
+Devoted Deductions grants authorized employees, contractors, and administrators
+of Devoted Deductions a limited, non-exclusive, non-transferable, revocable
+license to install and run the Software solely for internal tax preparation and
+operations authorized by Devoted Deductions.
+
+2. Restrictions
+No person or entity may, without prior written permission from Devoted
+Deductions:
+- Copy, distribute, publish, sublicense, sell, lease, or publicly release the
+  Software or any derivative work (including on public repositories or third-
+  party package registries).
+- Modify, translate, or create derivative works outside authorized Devoted
+  Deductions development workflows.
+- Remove or alter copyright, ownership, or compliance notices.
+
+3. Compliance & Data Responsibility
+The user is solely responsible for complying with applicable IRS, tax-software
+(including TaxWise Online), form-provider (including Cognito Forms), and
+data-privacy requirements when handling taxpayer records, SSNs, PINs, PTINs,
+and EFIN/ERO credentials.
+
+4. No Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+DEVOTED DEDUCTIONS OR ITS AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
