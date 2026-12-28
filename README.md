@@ -23,19 +23,8 @@
 - **Themes & Productivity:** Includes Midnight Black, Graphite, Dark Slate, Clean Light, Professional Light, and Custom Theme builders, one-click copy icons, collapsible navigation, and `Ctrl+K` global search.
 - **Automatic Updates:** Click **Check for Updates** in the sidebar or under **Settings -> Updates** to install new releases safely without losing data.
 
-## License
 
-**Proprietary Software — All Rights Reserved**
-
-© 2026 Devoted Deductions LLC. All Rights Reserved.
-
-This software ("Devoted Deductions"), including its compiled installers, executables, interface, and documentation, is the proprietary property of **Devoted Deductions LLC** and is licensed solely for internal use by authorized personnel of Devoted Deductions LLC.
-
-Without prior written permission from Devoted Deductions LLC, you may not:
-- Copy, redistribute, sublicense, sell, or publish the software or its installers.
-- Reverse engineer, decompile, disassemble, or modify the application.
-- Use the software outside of authorized Devoted Deductions LLC operations.
-
-**Disclaimer:** This software is provided "as is" for authorized internal workflow assistance. All tax return drafts prepared using this application must be reviewed, verified, and finalized by an authorized tax preparer.
-
-Made By Derrick
+![Dashboard](assets/preview.png)
+![Queue](assets/preview2.png)
+![Details](assets/preview3.png)
+![Settings](assets/preview4.png)
